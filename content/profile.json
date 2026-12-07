@@ -1,0 +1,165 @@
+{
+  "name": "FernanApps",
+  "brand": "FernanApps",
+  "role": "Desarrollador Móvil & Full-Stack",
+  "description": "FernanApps — Desarrollador móvil & full-stack. Android, React Native, Flutter, .NET, Angular, MCP y Claude Code.",
+  "logo": "FA",
+  "splash": {
+    "top": "FERNAN",
+    "bottom": "APPS"
+  },
+  "social": {
+    "github": "https://github.com/FernanApps",
+    "linkedin": "https://linkedin.com/in/fernanapps",
+    "email": "dev.fernan.apps@gmail.com"
+  },
+  "hero": {
+    "titleLine1": "Construyo apps móviles y sistemas full-stack.",
+    "titleLine2": "Y dirijo agentes ",
+    "titleAccent": "con criterio.",
+    "subtitle": "Desarrollador móvil & full-stack con +5 años. Android, React Native, Flutter, .NET y Angular. Uso agentes de código (Claude Code, Codex) y MCP para entregar más rápido, con revisión humana en cada paso.",
+    "ctaPrimary": "Ver proyectos",
+    "ctaSecondary": "GitHub"
+  },
+  "marquee": [
+    "Android",
+    "Kotlin",
+    "Jetpack Compose",
+    "React Native",
+    "Flutter",
+    "Claude Code",
+    "MCP",
+    "C# / .NET",
+    "Angular",
+    "SQL Server",
+    "TypeScript",
+    "Node.js"
+  ],
+  "stats": {
+    "experience": {
+      "eyebrow": "Experiencia",
+      "number": "+5",
+      "label": "años desarrollando",
+      "description": [
+        {
+          "t": "Apps en producción en Android, React Native y Flutter. Sistemas empresariales con "
+        },
+        {
+          "t": "Angular + C#/.NET + SQL Server",
+          "accent": true
+        },
+        {
+          "t": " integrados con SAP. Clientes en Perú, México y Colombia."
+        }
+      ],
+      "tags": [
+        "Kotlin",
+        "React Native",
+        "C# / .NET",
+        "Angular"
+      ]
+    },
+    "differentiator": {
+      "eyebrow": "Diferenciador",
+      "label": "+ IA",
+      "title": "Desarrollo con agentes de IA",
+      "subtitle": "Agentes de código · MCP · Hooks · Subagentes",
+      "description": [
+        {
+          "t": "Construyo y extiendo "
+        },
+        {
+          "t": "MCP servers",
+          "accent": true
+        },
+        {
+          "t": ". Con un flujo agéntico llevé apps a producción de punta a punta: yo descompongo el trabajo, reviso y corrijo. La IA pone la velocidad, yo pongo el "
+        },
+        {
+          "t": "criterio",
+          "accent": true
+        },
+        {
+          "t": "."
+        }
+      ]
+    }
+  },
+  "about": {
+    "lead": [
+      {
+        "t": "Soy "
+      },
+      {
+        "t": "FernanApps",
+        "accent": true
+      },
+      {
+        "t": ", desarrollador de software desde Lima, Perú."
+      }
+    ],
+    "paragraphs": [
+      [
+        {
+          "t": "Llevo +5 años construyendo apps móviles y sistemas empresariales para clientes en Perú, México y Colombia. Mi experiencia es freelance, en colaboraciones largas y proyectos propios, lo que me enseñó a entregar, comunicar y resolver problemas sin excusas."
+        }
+      ],
+      [
+        {
+          "t": "Desde finales de 2025 desarrollo con "
+        },
+        {
+          "t": "agentes de código y MCPs",
+          "strong": true
+        },
+        {
+          "t": " (Claude Code como herramienta principal, también Codex y OpenCode). No solo uso la IA: construyo herramientas con ella. Tengo 2 MCP servers públicos y apps en producción hechas con un flujo agéntico que yo dirijo y reviso."
+        }
+      ],
+      [
+        {
+          "t": "Abierto a roles "
+        },
+        {
+          "t": "remotos",
+          "strong": true
+        },
+        {
+          "t": " de desarrollo móvil, full-stack o integración de IA en productos reales."
+        }
+      ]
+    ],
+    "cards": [
+      {
+        "label": "Ubicación",
+        "value": "Lima, Perú",
+        "detail": "UTC-5 · Overlap con EE.UU."
+      },
+      {
+        "label": "Idiomas",
+        "value": "Español nativo",
+        "detail": "Inglés básico (lectura técnica)"
+      },
+      {
+        "label": "Disponibilidad",
+        "value": "Disponible",
+        "detail": "Full-time remoto",
+        "highlight": true
+      }
+    ]
+  },
+  "contact": {
+    "title": "¿Hablamos?",
+    "subtitle": "Si buscas un desarrollador que entienda tanto móvil y full-stack como el trabajo con agentes de IA, escríbeme.",
+    "ctaEmail": "Enviar email",
+    "ctaGithub": "GitHub",
+    "ctaLinkedin": "LinkedIn"
+  },
+  "footer": {
+    "copyright": "FernanApps — Lima, Perú · 2026",
+    "builtWith": "Construido con Kobweb + criterio"
+  },
+  "author": {
+    "role": "Desarrollador Móvil & Full-Stack · Lima, Perú"
+  }
+}

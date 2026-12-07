@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Mobile",
+    "items": [
+      { "name": "Kotlin", "icon": "kotlin" },
+      { "name": "Jetpack Compose", "icon": "compose" },
+      { "name": "React Native", "icon": "react" },
+      { "name": "Flutter", "icon": "flutter" },
+      { "name": "Bluetooth LE", "icon": "bluetooth" }
+    ]
+  },
+  {
+    "title": "Backend & Web",
+    "items": [
+      { "name": "C# / .NET", "icon": "csharp" },
+      { "name": "Angular", "icon": "angular" },
+      { "name": "Node.js", "icon": "nodejs" },
+      { "name": "Next.js", "icon": "nextjs" },
+      { "name": "TypeScript", "icon": "typescript" }
+    ]
+  },
+  {
+    "title": "Datos",
+    "items": [
+      { "name": "SQL Server", "icon": "sqlserver" },
+      { "name": "PostgreSQL", "icon": "postgresql" },
+      { "name": "Supabase", "icon": "supabase" },
+      { "name": "Firebase", "icon": "firebase" },
+      { "name": "Room / SQLite", "icon": "room" }
+    ]
+  },
+  {
+    "title": "IA & Agentes",
+    "items": [
+      { "name": "Claude Code / Codex", "icon": "claude", "highlight": true },
+      { "name": "MCP Servers", "icon": "mcp", "highlight": true },
+      { "name": "Hooks y subagentes", "icon": "hooks" },
+      { "name": "Prompt Engineering", "icon": "prompt" }
+    ]
+  }
+]

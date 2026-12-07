@@ -1,0 +1,59 @@
+[
+  {
+    "role": "Desarrollador Móvil y Backend",
+    "company": "BytesCode · colaboración freelance",
+    "period": "abr. 2025 – actualidad",
+    "summary": "Apps móviles y herramientas de backend para los clientes de un estudio de software.",
+    "highlights": [
+      "App de operaciones para seguridad privada en producción, con 5 módulos nativos en Kotlin.",
+      "App de clientes para ventas a crédito, de punta a punta.",
+      "Backend de automatización de WhatsApp con licenciamiento, cifrado y releases automáticas."
+    ],
+    "tags": ["React Native", "Kotlin", "Node.js", "TypeScript"]
+  },
+  {
+    "role": "Desarrollador Full-Stack",
+    "company": "Colaboración freelance continua · clientes en México",
+    "period": "nov. 2023 – abr. 2026",
+    "summary": "Apoyo directo a un desarrollador de una consultora de TI mexicana, entregando módulos completos de sistemas web y móviles.",
+    "highlights": [
+      "ERP de gestión de residuos integrado con SAP y facturación electrónica CFDI.",
+      "Sistemas empresariales con .NET y Angular: logística, certificación de transportistas, contabilidad y portales internos.",
+      "App Android de lectura BLE de equipos de refrigeración y app de asistencia vial con navegación GPS."
+    ],
+    "tags": ["C# / .NET", "Angular", "SQL Server", "Kotlin"]
+  },
+  {
+    "role": "Desarrollador Full-Stack",
+    "company": "Tulky · equipo freelance con un socio",
+    "period": "oct. 2024 – ene. 2026",
+    "summary": "Proyectos en equipo para clientes de Perú y Colombia.",
+    "highlights": [
+      "App de registro conversacional con IA de voz (ElevenLabs) y backend hexagonal en NestJS."
+    ],
+    "tags": ["Flutter", "NestJS", "PostgreSQL"]
+  },
+  {
+    "role": "Desarrollador de Software",
+    "company": "Proyectos freelance independientes",
+    "period": "2023 – 2026",
+    "summary": "Proyectos propios para distintos clientes.",
+    "highlights": [
+      "Servidor de impresión POS en Android y PWA de asistencia escolar offline-first.",
+      "App para un centro de Pole Dance con Compose Multiplatform y ASP.NET Core.",
+      "Apps Android a medida: turismo, rastreo GPS en tiempo real, reservas y educación."
+    ],
+    "tags": ["Kotlin", "Compose Multiplatform", "Next.js", "Flutter"]
+  },
+  {
+    "role": "Desarrollador Móvil",
+    "company": "App de streaming · freelance",
+    "period": "nov. 2020 – dic. 2022",
+    "summary": "Modernización de una app Android publicada en Google Play.",
+    "highlights": [
+      "Interfaz migrada de XML a Material Design y código de Java a Kotlin.",
+      "Reproductor optimizado: segundo plano, varias resoluciones y mejor uso de memoria."
+    ],
+    "tags": ["Kotlin", "Java", "Android"]
+  }
+]

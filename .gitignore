@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/
+
+# Kotlin
+.kotlin/
+kotlin-js-store/
+
+# IDE
+.idea/
+*.iml
+
+# Kobweb
+site/.kobweb/server/
+site/.kobweb/site/
+site/build/
+site/src/jsMain/resources/markdown/blog/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local
+.compare/
+CLAUDE.md

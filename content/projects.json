@@ -1,0 +1,85 @@
+[
+  {
+    "id": "app-seguridad-privada",
+    "group": "case",
+    "title": "App de operaciones para seguridad privada",
+    "description": "App Android en producción para agentes y supervisores: asistencia con selfie y detección de rostro, rondas QR con GPS, ocurrencias con evidencias, notificaciones push y botón de pánico. Cinco módulos nativos en Kotlin dentro de React Native.",
+    "tags": ["React Native", "Expo", "Kotlin", "FCM", "Claude Code"],
+    "badge": "En producción"
+  },
+  {
+    "id": "erp-gestion-residuos",
+    "group": "case",
+    "title": "ERP de gestión de residuos con SAP",
+    "description": "Módulos full-stack de un ERP para recolección de residuos: órdenes de servicio, facturación electrónica CFDI enviada a SAP y manifiestos regulatorios en PDF para impresora láser y matricial.",
+    "tags": ["C# / .NET 8", "Angular", "SQL Server", "SAP"],
+    "badge": "Full-stack"
+  },
+  {
+    "id": "registro-ia-voz",
+    "group": "case",
+    "title": "Registro conversacional con IA de voz",
+    "description": "App de registro de usuarios mediante un chat con IA por texto o voz. Las llamadas con ElevenLabs prellenan el formulario; backend hexagonal con proveedor de IA configurable (Gemini u OpenAI).",
+    "tags": ["Flutter", "NestJS", "PostgreSQL", "ElevenLabs"],
+    "badge": "IA de voz"
+  },
+  {
+    "id": "pwa-asistencia-escolar",
+    "group": "case",
+    "title": "Asistencia escolar con QR, offline-first",
+    "description": "PWA para 800 a 2000 alumnos: escaneo continuo del carnet, QR firmado con Ed25519 verificable sin conexión y cola local que se sincroniza sin duplicados. Construida desde cero en 3 días.",
+    "tags": ["Next.js", "React", "Supabase", "IndexedDB"],
+    "badge": "Desde cero"
+  },
+  {
+    "id": "app-ble-refrigeracion",
+    "group": "case",
+    "title": "Lectura BLE de equipos de refrigeración",
+    "description": "App Android de campo que escanea, activa y lee coolers por Bluetooth con SDKs de varios fabricantes. Escaneos automáticos con WorkManager y sincronización horaria con el backend.",
+    "tags": ["Kotlin", "Jetpack Compose", "Bluetooth LE", "WorkManager"],
+    "badge": "Android nativo"
+  },
+  {
+    "id": "app-ventas-credito",
+    "group": "case",
+    "title": "App de clientes para ventas a crédito",
+    "description": "Catálogo con plan de financiamiento, varios créditos por cliente con cronograma de pagos y comprobantes, notificaciones push y auto-actualización por CI.",
+    "tags": ["React Native", "TanStack Query", "Zustand", "FCM"],
+    "badge": "Cliente"
+  },
+  {
+    "id": "servidor-impresion-pos",
+    "group": "case",
+    "title": "Servidor de impresión POS en Android",
+    "description": "App para tablet que expone una API HTTP embebida, recibe las ventas de otro sistema y las imprime por ESC/POS en una impresora térmica, con servicio en primer plano y reinicio automático.",
+    "tags": ["Kotlin", "Jetpack Compose", "NanoHTTPD", "ESC/POS"],
+    "badge": "Android nativo"
+  },
+  {
+    "id": "mcp-database-server",
+    "group": "oss",
+    "title": "mcp-database-server",
+    "description": "Fork con ~25 herramientas exclusivas de SQL Server: gestión de procedures, functions, views y sistema de backup/restore con versionado y diff.",
+    "tags": ["TypeScript", "MCP", "SQL Server", "Claude Code"],
+    "badge": "Fork extendido",
+    "github": "https://github.com/FernanApps/mcp-database-server"
+  },
+  {
+    "id": "httptoolkit-mcp",
+    "group": "oss",
+    "title": "httptoolkit-mcp",
+    "description": "MCP server que lee en tiempo real el tráfico HTTP de HTTP Toolkit. Requirió parchear la UI con middleware en webpack dev-server.",
+    "tags": ["Node.js", "MCP", "HTTP Toolkit"],
+    "badge": "Desde cero",
+    "github": "https://github.com/FernanApps/httptoolkit-mcp"
+  },
+  {
+    "id": "fernanapps-dev",
+    "group": "oss",
+    "title": "fernanapps.dev",
+    "description": "Este portafolio. Kotlin/JS con Kobweb; todo el contenido sale de archivos JSON y Markdown, así que cualquiera puede hacer fork y usarlo como plantilla.",
+    "tags": ["Kotlin", "Kobweb", "Compose HTML"],
+    "badge": "Open source",
+    "github": "https://github.com/FernanApps/fernanapps.dev"
+  }
+]

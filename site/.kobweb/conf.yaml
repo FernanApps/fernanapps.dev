@@ -1,0 +1,14 @@
+site:
+  title: "FernanApps"
+
+server:
+  files:
+    dev:
+      contentRoot: "build/processedResources/js/main/public"
+      script: "build/kotlin-webpack/js/developmentExecutable/fernanapps.js"
+      api: "build/libs/fernanapps.jar"
+    prod:
+      script: "build/kotlin-webpack/js/productionExecutable/fernanapps.js"
+      siteRoot: ".kobweb/site"
+
+  port: 8095
