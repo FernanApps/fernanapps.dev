@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "accent": "#C6FD0E",
+    "bg": "#0A0A0A",
+    "surface": "#141414",
+    "surfaceHover": "#1A1A1A",
+    "border": "#2A2A2A",
+    "text": "#F0F0EC",
+    "textSecondary": "#9A9B95",
+    "textDim": "#6B6C66"
+  },
+  "fonts": {
+    "display": "Space Grotesk",
+    "mono": "JetBrains Mono",
+    "body": "Inter",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap"
+  }
+}

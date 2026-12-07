@@ -10,6 +10,7 @@ código Kotlin.
 
 ```
 content/
+  theme.json       ← color de acento, paleta base y tipografías (Google Fonts)
   profile.json     ← tu identidad, redes, hero, "sobre mí", stats, contacto, footer
   projects.json    ← tus proyectos (casos de estudio y open source)
   cases/<id>.md    ← caso de estudio de un proyecto sin repo público (opcional)
@@ -23,6 +24,31 @@ content/
 Al compilar, Gradle lee `content/`, genera código Kotlin tipado (`SiteContent`) y copia los artículos
 e imágenes al sitio. Como es build-time, **todo el contenido queda dentro del HTML exportado** (bueno
 para SEO y para compartir enlaces). Editas en `content/` → recompilas → listo.
+
+### `theme.json`
+
+Colores y tipografías del sitio (incluye el color de acento del canvas neural y el link de Google Fonts):
+
+```json
+{
+  "colors": {
+    "accent": "#C6FD0E",
+    "bg": "#0A0A0A",
+    "surface": "#141414",
+    "surfaceHover": "#1A1A1A",
+    "border": "#2A2A2A",
+    "text": "#F0F0EC",
+    "textSecondary": "#9A9B95",
+    "textDim": "#6B6C66"
+  },
+  "fonts": {
+    "display": "Space Grotesk",
+    "mono": "JetBrains Mono",
+    "body": "Inter",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=..."
+  }
+}
+```
 
 ### `profile.json`
 
@@ -159,10 +185,6 @@ Genera un sitio estático compatible con GitHub Pages, Netlify, Firebase, etc.
   - `strings/Strings.kt` — solo etiquetas de UI (nav, "Copiar", números de sección).
   - `components/` — secciones (`Hero`, `Stack`, `Blog`…), layouts y widgets reutilizables.
 - `site/build.gradle.kts` — configuración y la tarea `generateSiteContent`.
-
-## Pendiente
-
-- Mover el tema (color de acento, tipografías) a `content/` para personalizarlo sin tocar Kotlin.
 
 ## Licencia
 

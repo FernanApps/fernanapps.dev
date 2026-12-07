@@ -23,15 +23,23 @@ kobweb {
     app {
         index {
             description.set(siteDescription)
-            head.add {
-                link(rel = "preconnect", href = "https://fonts.googleapis.com")
-                link(rel = "preconnect", href = "https://fonts.gstatic.com") {
-                    attributes["crossorigin"] = ""
+            val fontsHref = providers
+                .fileContents(rootProject.layout.projectDirectory.file("content/theme.json"))
+                .asText
+                .map {
+                    val root = JsonSlurper().parseText(it) as Map<*, *>
+                    val fonts = root["fonts"] as? Map<*, *>
+                    fonts?.get("googleFontsUrl")?.toString().orEmpty()
                 }
-                link(
-                    rel = "stylesheet",
-                    href = "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap"
-                )
+                .get()
+            head.add {
+                if (fontsHref.isNotBlank()) {
+                    link(rel = "preconnect", href = "https://fonts.googleapis.com")
+                    link(rel = "preconnect", href = "https://fonts.gstatic.com") {
+                        attributes["crossorigin"] = ""
+                    }
+                    link(rel = "stylesheet", href = fontsHref)
+                }
                 script(src = "https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js") {}
                 script(src = "https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js") {}
             }
@@ -347,6 +355,33 @@ val generateSiteContent = tasks.register("generateSiteContent") {
             sb.appendLine("            readTime = ${kotlinString(post["readTime"])},")
             sb.appendLine("        ),")
         }
+        sb.appendLine("    )")
+        sb.appendLine()
+
+        // Tema (colores y tipografias): content/theme.json
+        fun parseHexRgb(hex: Any?, fallback: String): String {
+            val clean = (hex?.toString()?.trim()?.takeIf { it.isNotEmpty() } ?: fallback).removePrefix("#")
+            val v = clean.toInt(16)
+            val r = (v shr 16) and 0xFF
+            val g = (v shr 8) and 0xFF
+            val b = v and 0xFF
+            return "RgbColor($r, $g, $b)"
+        }
+        val theme = readMap("theme.json")
+        val themeColors = map(theme["colors"])
+        val themeFonts = map(theme["fonts"])
+        sb.appendLine("    val theme: ThemeContent = ThemeContent(")
+        sb.appendLine("        accent = ${parseHexRgb(themeColors["accent"], "#C6FD0E")},")
+        sb.appendLine("        bg = ${parseHexRgb(themeColors["bg"], "#0A0A0A")},")
+        sb.appendLine("        surface = ${parseHexRgb(themeColors["surface"], "#141414")},")
+        sb.appendLine("        surfaceHover = ${parseHexRgb(themeColors["surfaceHover"], "#1A1A1A")},")
+        sb.appendLine("        border = ${parseHexRgb(themeColors["border"], "#2A2A2A")},")
+        sb.appendLine("        text = ${parseHexRgb(themeColors["text"], "#F0F0EC")},")
+        sb.appendLine("        textSecondary = ${parseHexRgb(themeColors["textSecondary"], "#9A9B95")},")
+        sb.appendLine("        textDim = ${parseHexRgb(themeColors["textDim"], "#6B6C66")},")
+        sb.appendLine("        fontDisplay = ${kotlinString(themeFonts["display"] ?: "Space Grotesk")},")
+        sb.appendLine("        fontMono = ${kotlinString(themeFonts["mono"] ?: "JetBrains Mono")},")
+        sb.appendLine("        fontBody = ${kotlinString(themeFonts["body"] ?: "Inter")},")
         sb.appendLine("    )")
         sb.appendLine("}")
 

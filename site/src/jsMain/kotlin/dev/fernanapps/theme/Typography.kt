@@ -1,10 +1,12 @@
 package dev.fernanapps.theme
 
+import dev.fernanapps.content.SiteContent
+
 object Typography {
-    // Familias
-    const val display = "Space Grotesk"
-    const val mono = "JetBrains Mono"
-    const val body = "Inter"
+    // Familias (configurables en content/theme.json)
+    val display: String get() = SiteContent.theme.fontDisplay
+    val mono: String get() = SiteContent.theme.fontMono
+    val body: String get() = SiteContent.theme.fontBody
 
     // Tamaños (rem)
     object Size {
