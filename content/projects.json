@@ -56,6 +56,15 @@
     "badge": "Android nativo"
   },
   {
+    "id": "agentfit",
+    "group": "oss",
+    "title": "AgentFit",
+    "description": "CLI open source en Python que evalúa agentes de código sobre tareas reales minadas del historial de git de tu repo: confiabilidad (pass^k), costo por tarea resuelta, detección de trampas, seguridad y optimización de AGENTS.md.",
+    "tags": ["Python", "ACP", "Docker", "CLI"],
+    "badge": "En construcción",
+    "github": "https://github.com/FernanApps/AgentFit"
+  },
+  {
     "id": "mcp-database-server",
     "group": "oss",
     "title": "mcp-database-server",
