@@ -77,4 +77,9 @@ object Strings {
         const val description = "El enlace que buscas no existe o fue movido."
         const val backHome = "Volver al inicio"
     }
+
+    object Bio {
+        const val pageTitle = "Links"
+        const val fullSite = "Ir al portafolio completo"
+    }
 }

@@ -23,6 +23,7 @@ kobweb {
     app {
         index {
             description.set(siteDescription)
+            faviconPath.set("/favicon.ico?v=2")
             val fontsHref = providers
                 .fileContents(rootProject.layout.projectDirectory.file("content/theme.json"))
                 .asText
@@ -33,7 +34,7 @@ kobweb {
                 }
                 .get()
             head.add {
-                link(rel = "icon", href = "/favicon.svg", type = "image/svg+xml")
+                link(rel = "icon", href = "/favicon.svg?v=2", type = "image/svg+xml")
                 if (fontsHref.isNotBlank()) {
                     link(rel = "preconnect", href = "https://fonts.googleapis.com")
                     link(rel = "preconnect", href = "https://fonts.gstatic.com") {
@@ -383,6 +384,28 @@ val generateSiteContent = tasks.register("generateSiteContent") {
         sb.appendLine("        fontDisplay = ${kotlinString(themeFonts["display"] ?: "Space Grotesk")},")
         sb.appendLine("        fontMono = ${kotlinString(themeFonts["mono"] ?: "JetBrains Mono")},")
         sb.appendLine("        fontBody = ${kotlinString(themeFonts["body"] ?: "Inter")},")
+        sb.appendLine("    )")
+        sb.appendLine()
+
+        // Bio / links para redes sociales: content/bio.json
+        val bio = readMap("bio.json")
+        sb.appendLine("    val bio: BioContent = BioContent(")
+        sb.appendLine("        handle = ${kotlinString(bio["handle"])},")
+        sb.appendLine("        tagline = ${kotlinString(bio["tagline"])},")
+        sb.appendLine("        links = listOf(")
+        @Suppress("UNCHECKED_CAST")
+        (bio["links"] as? List<Map<String, Any?>>).orEmpty().forEach { l ->
+            val hl = (l["highlight"] as? Boolean) ?: false
+            sb.appendLine("            BioLink(")
+            sb.appendLine("                title = ${kotlinString(l["title"])},")
+            sb.appendLine("                subtitle = ${kotlinString(l["subtitle"])},")
+            sb.appendLine("                url = ${kotlinString(l["url"])},")
+            sb.appendLine("                icon = ${kotlinString(l["icon"] ?: "globe")},")
+            sb.appendLine("                badge = ${kotlinString(l["badge"])},")
+            sb.appendLine("                highlight = $hl,")
+            sb.appendLine("            ),")
+        }
+        sb.appendLine("        ),")
         sb.appendLine("    )")
         sb.appendLine("}")
 

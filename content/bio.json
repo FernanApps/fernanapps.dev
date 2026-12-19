@@ -1,0 +1,50 @@
+{
+  "handle": "@FernanApps",
+  "tagline": "Desarrollador Móvil & Full-Stack · Construyendo con agentes de IA",
+  "links": [
+    {
+      "title": "AgentFit",
+      "subtitle": "CLI open source para evaluar agentes de código en tu repo",
+      "url": "/proyecto?id=agentfit",
+      "icon": "terminal",
+      "badge": "En construcción",
+      "highlight": true
+    },
+    {
+      "title": "TikTok",
+      "subtitle": "@FernanApps · Videos cortos de desarrollo e IA",
+      "url": "https://www.tiktok.com/@FernanApps",
+      "icon": "tiktok"
+    },
+    {
+      "title": "YouTube",
+      "subtitle": "@FernanApps · Demos y proyectos en detalle",
+      "url": "https://www.youtube.com/@FernanApps",
+      "icon": "youtube"
+    },
+    {
+      "title": "LinkedIn",
+      "subtitle": "Perfil profesional y experiencia",
+      "url": "https://linkedin.com/in/fernanapps",
+      "icon": "linkedin"
+    },
+    {
+      "title": "GitHub",
+      "subtitle": "Repositorios open source y MCP servers",
+      "url": "https://github.com/FernanApps",
+      "icon": "github"
+    },
+    {
+      "title": "Portafolio completo",
+      "subtitle": "Casos de estudio, stack y artículos",
+      "url": "/",
+      "icon": "globe"
+    },
+    {
+      "title": "Contacto por email",
+      "subtitle": "dev.fernan.apps@gmail.com",
+      "url": "mailto:dev.fernan.apps@gmail.com",
+      "icon": "mail"
+    }
+  ]
+}

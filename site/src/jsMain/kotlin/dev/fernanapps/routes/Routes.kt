@@ -10,5 +10,6 @@ object Routes {
     const val about = "/#sobre-mi"
     const val contact = "/#contacto"
     const val project = "/proyecto"
+    const val bio = "/bio"
     fun project(id: String) = "$project?id=$id"
 }
